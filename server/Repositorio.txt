@@ -1,22 +1,35 @@
-EVIDENCIA: GA7-220501096-AA3-EV01
-CODIFICACIÓN DE MÓDULOS DEL SOFTWARE STAND-ALONE, WEB Y MÓVIL
-PROGRAMA: TECNOLOGÍA EN ANÁLISIS Y DESARROLLO DE SOFTWARE (ADSO)
-FICHA: 3336195
-PROYECTO FORMATIVO: THE CLOSET SHOWROOM
+The Closet Showroom - Backend API
 
-INFORMACIÓN DEL EQUIPO DE DESARROLLO:
-- Nicolás Stiven Moreno López (Administrador: Nick-Star-bit)
-- David Pinto (Colaborador: davidsgames4804-collab)
-- Franki Jiménez Muñoz (Colaborador: frankijimu-oss)
+Esta es la API del backend de "The Closet Showroom", hecha con Node.js, Express y MySQL ("mysql2/promise") para manejar el registro e inicio de sesión, los productos, los pedidos y los usuarios de la tienda.
 
-REPOSITORIO OFICIAL DEL PROYECTO (GITHUB):
-https://github.com/Nick-Star-bit/TheCloset
+¿Por qué usamos MySQL y no MongoDB?
 
-TECNOLOGÍAS Y ESTRUCTURA:
-- Entorno de Ejecución: Node.js / Express.js (Backend API REST)
-- Base de Datos: MySQL (Driver mysql2/promise)
-- Módulos Codificados:
-  * /api/auth (Autenticación y Registro de usuarios)
-  * /api/productos (Gestión y catálogo de prendas de vestir)
-  * /api/usuarios (Módulo administrativo de perfiles)
-  * /api/pedidos (Historial y gestión de compras)
+En el material de apoyo se habla bastante de MongoDB y Mongoose, pero para "The Closet Showroom" decidimos trabajar con MySQL usando "mysql2/promise" porque en una tienda con usuarios, prendas/productos y pedidos las relaciones entre datos son clave: nos ayuda a mantener los datos ordenados, validar relaciones y evitar inconsistencias al registrar o consultar información.
+
+Cómo está organizado el backend ("server/")
+
+"src/index.js": arranca el servidor de Express, configura los middlewares y conecta las rutas.
+"src/config/db.js": maneja la conexión hacia MySQL.
+"src/controllers/": tiene la lógica de cada módulo ("authController.js", "userController.js", "productController.js" y "orderController.js").
+"src/routes/": define los endpoints de cada módulo ("authRoutes.js", "userRoutes.js", "productRoutes.js" y "orderRoutes.js").
+
+Cómo instalarlo y correrlo
+
+1. Clona el repositorio:
+git clone https://github.com/Nick-star-bit/TheCloset.git
+2. Entra a la carpeta "server" e instala las dependencias:
+cd server
+npm install
+3. Configura los datos de conexión a MySQL (host, usuario, contraseña, puerto y nombre de la base de datos) y crea la base de datos con sus tablas antes de levantar la API.
+4. Inicia el servidor:
+npm start
+(o "node src/index.js", según lo que tengas configurado en "package.json").
+
+Rutas principales y pruebas
+
+POST /api/auth/register - Registrar usuario
+POST /api/auth/login - Iniciar sesión
+GET /api/productos - Ver productos
+POST /api/pedidos/crear - Crear pedido
+GET /api/usuarios - Consultar usuarios
+Las pruebas de estas rutas las probamos en Postman y quedan respaldadas con la colección "The Closet.postman_collection-1.json".

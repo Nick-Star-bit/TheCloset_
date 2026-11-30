@@ -16,7 +16,7 @@ Cómo está organizado el backend ("server/")
 Cómo instalarlo y correrlo
 
 1. Clona el repositorio:
-git clone https://github.com/Nick-star-bit/TheCloset.git
+git clone https://github.com/Nick-star-bit
 2. Entra a la carpeta "server" e instala las dependencias:
 cd server
 npm install

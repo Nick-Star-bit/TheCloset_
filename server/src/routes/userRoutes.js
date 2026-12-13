@@ -12,4 +12,3 @@ router.put("/:id", userController.updateUser); // Actualizar usuario
 router.delete("/:id", userController.deleteUser); // Eliminar usuario
 
 module.exports = router;
-```[span_7](start_span)[span_7](end_span)

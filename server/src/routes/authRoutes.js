@@ -9,4 +9,3 @@ router.post("/registro", registrarUsuario); // Registra un nuevo usuario
 router.post("/login", loginUsuario); // Inicia sesión con credenciales
 
 module.exports = router;
-```[span_4](start_span)[span_4](end_span)

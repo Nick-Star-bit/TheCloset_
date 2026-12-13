@@ -12,4 +12,3 @@ router.put("/:id", productController.updateProduct); // Actualiza un producto ex
 router.delete("/:id", productController.deleteProduct); // Elimina un producto por ID
 
 module.exports = router;
-```[span_6](start_span)[span_6](end_span)

@@ -16,4 +16,3 @@ router.get("/orders/:id", getOrderById); // Obtiene un pedido por su ID
 router.patch("/orders/:id", updateOrder); // Actualiza el estado de un pedido
 
 module.exports = router;
-

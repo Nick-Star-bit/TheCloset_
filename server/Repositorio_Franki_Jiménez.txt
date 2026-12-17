@@ -1,5 +1,5 @@
-EVIDENCIA: GA7-220501096-AA5-EV01 - Diseño y desarrollo de servicios web - caso
-APRENDIZ: Franki Jiménez Muñoz
+EVIDENCIA: GA8-220501096-AA1-EV01 - Diseño y desarrollo de servicios web - caso
+APRENDIZ: Franki Jiménez 
 FICHA: 3336195
 PROYECTO FORMATIVO: The Closet 
 

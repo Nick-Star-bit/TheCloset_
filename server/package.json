@@ -1,7 +1,7 @@
 {
   "name": "the-closet-backend",
   "version": "1.0.0",
-  "description": "Backend de Autenticación para The Closet Showroom - SENA GA7-220501096-AA5",
+  "description": "Backend de Autenticación para The Closet Showroom - SENA GA8-220501096-AA1-EV01",
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",
